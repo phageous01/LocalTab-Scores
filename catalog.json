@@ -4748,6 +4748,21 @@
       "sourceUrl": "https://flat.io/score/63d605f6dfccb5179d37982d",
       "partsCount": 1,
       "pdfPages": 6
+    },
+    "Into the Sky": {
+      "title": "Into the Sky",
+      "instrument": "Modern Bass",
+      "tuning": [
+        "B0",
+        "E1",
+        "A1",
+        "D2",
+        "G2"
+      ],
+      "measures": 84,
+      "meter": "4/4",
+      "tempo": "86",
+      "publishedAt": "2026-11-29T21:11:11+00:00"
     }
   }
 }
