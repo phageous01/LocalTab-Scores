@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd"><score-partwise version="4.0">
   <work>
-    <work-title>クロノスタシス</work-title>
+    <work-title>Kinoko Teikoku - クロノスタシス</work-title>
   </work>
   <identification>
     <encoding>
@@ -34,7 +34,7 @@
   </defaults>
   <credit>
     <credit-type>title</credit-type>
-    <credit-words>クロノスタシス</credit-words>
+    <credit-words>Kinoko Teikoku - クロノスタシス</credit-words>
   </credit>
   <part-list>
     <score-part id="P1">
