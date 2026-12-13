@@ -4777,6 +4777,20 @@
       "meter": "4/4",
       "tempo": "84",
       "publishedAt": "2026-12-13T22:08:35+00:00"
+    },
+    "The Floatings - monica": {
+      "title": "The Floatings - monica",
+      "instrument": "Electric Bass TAB",
+      "tuning": [
+        "E1",
+        "A1",
+        "D2",
+        "G2"
+      ],
+      "measures": 116,
+      "meter": "4/4",
+      "tempo": "90",
+      "publishedAt": "2026-12-13T22:09:08+00:00"
     }
   }
 }
