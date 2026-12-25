@@ -4805,6 +4805,20 @@
       "meter": "4/4",
       "tempo": "126",
       "publishedAt": "2026-12-20T21:25:08+00:00"
+    },
+    "Kinoko Teikoku - Last Dance": {
+      "title": "Kinoko Teikoku - Last Dance",
+      "instrument": "Bass",
+      "tuning": [
+        "E1",
+        "A1",
+        "D2",
+        "G2"
+      ],
+      "measures": 110,
+      "meter": "4/4",
+      "tempo": "96",
+      "publishedAt": "2026-12-25T22:06:22+00:00"
     }
   }
 }
